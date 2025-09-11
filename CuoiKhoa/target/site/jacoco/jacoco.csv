@@ -1,0 +1,10 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+TDDE,com.bookshop.service,OrderService,4,169,2,10,1,37,2,9,0,5
+TDDE,com.bookshop.service,CartService,5,106,0,6,0,24,1,8,1,5
+TDDE,com.bookshop.service,AuthService,0,34,0,8,0,6,0,6,0,2
+TDDE,com.bookshop.model,User,17,29,0,0,5,10,5,5,5,5
+TDDE,com.bookshop.model,CartItem,14,19,0,0,4,7,4,4,4,4
+TDDE,com.bookshop.model,Book,49,25,0,0,16,7,11,7,11,7
+TDDE,com.bookshop.model,Order.Status,0,21,0,0,0,1,0,1,0,1
+TDDE,com.bookshop.model,Order,33,33,4,0,8,9,5,7,3,7
+TDDE,com.bookshop.model,Cart,11,29,0,0,3,10,3,5,3,5

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Book.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">TDDE</a> &gt; <a href="index.source.html" class="el_package">com.bookshop.model</a> &gt; <span class="el_source">Book.java</span></div><h1>Book.java</h1><pre class="source lang-java linenums">package com.bookshop.model;
+
+public class Book {
+    private Long id;
+    private String title;
+    private String author;
+    private String publisher;
+    private String isbn;
+    private double price;
+    private int stockQuantity;
+    private String description;
+
+<span class="fc" id="L13">    public Book() {}</span>
+
+<span class="nc" id="L15">    public Book(Long id, String title, double price, int stockQuantity) {</span>
+<span class="nc" id="L16">        this.id = id;</span>
+<span class="nc" id="L17">        this.title = title;</span>
+<span class="nc" id="L18">        this.price = price;</span>
+<span class="nc" id="L19">        this.stockQuantity = stockQuantity;</span>
+<span class="nc" id="L20">    }</span>
+
+<span class="fc" id="L22">    public Long getId() { return id; }</span>
+<span class="fc" id="L23">    public void setId(Long id) { this.id = id; }</span>
+
+<span class="nc" id="L25">    public String getTitle() { return title; }</span>
+<span class="fc" id="L26">    public void setTitle(String title) { this.title = title; }</span>
+
+<span class="nc" id="L28">    public String getAuthor() { return author; }</span>
+<span class="nc" id="L29">    public void setAuthor(String author) { this.author = author; }</span>
+
+<span class="nc" id="L31">    public String getPublisher() { return publisher; }</span>
+<span class="nc" id="L32">    public void setPublisher(String publisher) { this.publisher = publisher; }</span>
+
+<span class="nc" id="L34">    public String getIsbn() { return isbn; }</span>
+<span class="nc" id="L35">    public void setIsbn(String isbn) { this.isbn = isbn; }</span>
+
+<span class="nc" id="L37">    public double getPrice() { return price; }</span>
+<span class="fc" id="L38">    public void setPrice(double price) { this.price = price; }</span>
+
+<span class="fc" id="L40">    public int getStockQuantity() { return stockQuantity; }</span>
+<span class="fc" id="L41">    public void setStockQuantity(int stockQuantity) { this.stockQuantity = stockQuantity; }</span>
+
+<span class="nc" id="L43">    public String getDescription() { return description; }</span>
+<span class="nc" id="L44">    public void setDescription(String description) { this.description = description; }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>

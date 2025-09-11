@@ -1,0 +1,12 @@
+com\bookshop\repo\OrderRepository.class
+com\bookshop\model\Book.class
+com\bookshop\repo\CartRepository.class
+com\bookshop\service\OrderService.class
+com\bookshop\service\CartService.class
+com\bookshop\model\CartItem.class
+com\bookshop\model\User.class
+com\bookshop\model\Cart.class
+com\bookshop\repo\BookRepository.class
+com\bookshop\service\AuthService.class
+com\bookshop\model\Order.class
+com\bookshop\model\Order$Status.class

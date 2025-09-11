@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Order.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">TDDE</a> &gt; <a href="index.source.html" class="el_package">com.bookshop.model</a> &gt; <span class="el_source">Order.java</span></div><h1>Order.java</h1><pre class="source lang-java linenums">package com.bookshop.model;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Order {
+<span class="fc" id="L7">    public enum Status { NEW, COMPLETED, CANCELED }</span>
+
+    private Long id;
+    private User user;
+<span class="pc" id="L11">    private List&lt;CartItem&gt; items = new ArrayList&lt;&gt;();</span>
+<span class="pc" id="L12">    private Status status = Status.NEW;</span>
+
+<span class="fc" id="L14">    public Order() {}</span>
+
+<span class="nc" id="L16">    public Order(Long id, User user, List&lt;CartItem&gt; items, Status status) {</span>
+<span class="nc" id="L17">        this.id = id;</span>
+<span class="nc" id="L18">        this.user = user;</span>
+<span class="nc bnc" id="L19" title="All 2 branches missed.">        if (items != null) this.items = items;</span>
+<span class="nc bnc" id="L20" title="All 2 branches missed.">        if (status != null) this.status = status;</span>
+<span class="nc" id="L21">    }</span>
+
+<span class="nc" id="L23">    public Long getId() { return id; }</span>
+<span class="fc" id="L24">    public void setId(Long id) { this.id = id; }</span>
+
+<span class="nc" id="L26">    public User getUser() { return user; }</span>
+<span class="fc" id="L27">    public void setUser(User user) { this.user = user; }</span>
+
+<span class="fc" id="L29">    public List&lt;CartItem&gt; getItems() { return items; }</span>
+<span class="fc" id="L30">    public void setItems(List&lt;CartItem&gt; items) { this.items = items; }</span>
+
+<span class="fc" id="L32">    public Status getStatus() { return status; }</span>
+<span class="fc" id="L33">    public void setStatus(Status status) { this.status = status; }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>
